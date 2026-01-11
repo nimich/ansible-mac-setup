@@ -1,0 +1,6 @@
+- name: MacBook M2 development setup
+  hosts: localhost
+  gather_facts: yes
+
+  roles:
+    - homebrew
